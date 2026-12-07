@@ -2,8 +2,9 @@ use axum::extract::rejection::{FormRejection, JsonRejection, PathRejection, Quer
 use axum::http::StatusCode;
 use axum::response::IntoResponse;
 
-/// Which extractor rejected the request.
+/// Which extractor rejected the request. New kinds may be added in minor releases.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[non_exhaustive]
 pub enum RejectionKind {
     Json,
     Path,
