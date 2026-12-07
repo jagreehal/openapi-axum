@@ -8,7 +8,11 @@ all-features = true
 # Fail on any RustSec vulnerability, and on crates marked unmaintained or yanked.
 unmaintained = "all"
 yanked = "deny"
-ignore = []
+ignore = [
+    # chrono is unmaintained with no successor yet; it's only pulled in by the optional
+    # `chrono` feature. Revisit when a maintained replacement exists.
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained, no safe upgrade; optional feature only" },
+]
 
 [licenses]
 # Permissive licences only: everything here is compatible with shipping openapi-axum as MIT.
