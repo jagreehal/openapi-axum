@@ -68,7 +68,7 @@ let (router, openapi) = ApiRouter::new()
 
 ```toml
 [dependencies]
-openapi-axum = { version = "0.4", features = ["uuid"] }
+openapi-axum = { version = "0.5", features = ["uuid"] }
 axum = "0.8"
 utoipa = "6"
 serde = { version = "1", features = ["derive"] }
@@ -339,7 +339,7 @@ npx skills add jagreehal/openapi-axum --skill openapi-axum
 
 ## Status
 
-0.4. The API may change before 1.0. Issues and small reproductions are welcome.
+0.5. The API may change before 1.0. Issues and small reproductions are welcome.
 
 ## License
 
