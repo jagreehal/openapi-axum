@@ -15,13 +15,13 @@ openapi-axum reads axum handler signatures and builds the OpenAPI document from 
 
 ```toml
 [dependencies]
-openapi-axum = "0.4"
+openapi-axum = "0.5"
 axum = "0.8"
 utoipa = "6"
 serde = { version = "1", features = ["derive"] }
 
 [dev-dependencies]
-openapi-axum = { version = "0.4", features = ["testing"] }
+openapi-axum = { version = "0.5", features = ["testing"] }
 ```
 
 Request and response types derive `utoipa::ToSchema`. Query and path structs derive `IntoParams` or `ToSchema`.

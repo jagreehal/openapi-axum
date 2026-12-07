@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.5.0
 
 - `Multipart<T>` (feature `multipart`): `multipart/form-data` bodies documented from `T`, with `FilePart` fields as binary file parts. Parts are validated against the published schema, and rejections reach your error type as `RejectionKind::Multipart`.
 - `assert_conforms` sends multipart bodies, including generated invalid ones.
