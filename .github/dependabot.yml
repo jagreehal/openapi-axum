@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # One PR a week for non-breaking bumps; majors still come one per crate.
+    groups:
+      cargo:
+        update-types: [minor, patch]
   - package-ecosystem: github-actions
     directory: /
     schedule:
